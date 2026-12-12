@@ -1,9 +1,9 @@
 # DSA 2.0 Capstone Projects
 Capstone projects for Digital SkillUp Africa 2.0 (Data Science and Machine Learning).
 
-**Group:** 44
-**Members:** None
-**Group leader:** David Fabunmi Toluwalase
+- **Group:** 44
+- **Members:** None
+- **Group leader:** David Fabunmi Toluwalase
 
 ## Project 1: Predicting Financial Stress from Mobile Money Data
 Predicts the probability that a customer will face liquidity stress in the next 30 days, using six months of mobile money transactions.
