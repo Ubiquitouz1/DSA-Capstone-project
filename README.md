@@ -1,7 +1,7 @@
 # DSA 2.0 Capstone Projects
 Capstone projects for Digital SkillUp Africa 2.0 (Data Science and Machine Learning).
 
-**Group:**44
+**Group:** 44
 **Members:** None
 **Group leader:** David Fabunmi Toluwalase
 
